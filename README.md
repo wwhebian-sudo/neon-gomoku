@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# neon-gomoku
+
+Neon Gomoku five-in-a-row board game firmware for **M5Stack CoreP4X (ESP32-P4)**.
+
+- **Hardware / Platform**: M5Stack CoreP4X (ESP32-P4)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # NEON GOMOKU · CoreP4X 五子棋
 
 CoreP4X 上的霓虹风 15×15 五子棋：人机三档 AI + 双人对战，无背景音乐。
